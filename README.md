@@ -57,6 +57,7 @@ The following steps were performed:
 | Frequent | 1,801 |
 
 ## Dashboard
+![Online Retail Power BI Dashboard](online-retail-dashboard.png)
 The Power BI dashboard includes:
 - Revenue, invoice, customer, and AOV KPIs.
 - Monthly revenue trends.
